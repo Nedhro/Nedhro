@@ -22,9 +22,13 @@ I am eager to bring my extensive experience, technical acumen, and leadership sk
 
 ### What I Do:
 - **Enterprise Full-Stack Development**: Specializing in scalable, secure apps with Java, Spring Boot, and React.
+  
 - **Architecting Distributed Systems**: Event-driven systems using Kafka, gRPC, Redis, and CQRS.
+  
 - **DevOps & CI/CD**: Cloud-native deployments with Docker, Kubernetes, ArgoCD, and APISIX Gateway.
+  
 - **Mentorship & Technical Leadership**: Guiding teams, building communities, and fostering engineering excellence.
+  
 - **Domain-Driven Design & Multi-Tenant Systems**: Architecting extensible systems tailored for healthcare and automation domains.
 
 **Familiar with the languages and tools:**
