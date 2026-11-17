@@ -67,6 +67,7 @@ I am eager to bring my extensive experience, technical acumen, and leadership sk
 </div>
 
 ---
+
 ### Let’s Connect
 <div align="center">
 <p align="center">
