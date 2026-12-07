@@ -1,4 +1,4 @@
-## [Mohammad Amdadul Islam Nidhro](https://nedhro.web.app/)👋
+## [MD Amdadul Islam Nidhro](https://nedhro.web.app/)👋
 
 ***Building the Future byte by byte, Engineering Innovation, Empowering the Next Generation Through Code***
 
