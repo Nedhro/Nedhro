@@ -18,6 +18,7 @@ With a mindset rooted in innovation and lifelong learning, I go beyond just writ
 I am eager to bring my extensive experience, technical acumen, and leadership skills to contribute to the continued success of forward-thinking organizations. Let's collaborate to drive innovation and shape the future of technology.
 
 ### What I Do:
+
 - **Enterprise Full-Stack Development**: Specializing in scalable, secure apps with Java, Spring Boot, and React.
   
 - **Architecting Distributed Systems**: Event-driven systems using Kafka, gRPC, Redis, and CQRS.
