@@ -59,6 +59,7 @@ I am eager to bring my extensive experience, technical acumen, and leadership sk
 **Github Stats:**
 
 <div align="center">
+  
 <p align="center">
   <img src="https://yourinsights.vercel.app/api/insight?username=nedhro&theme=radical&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" />
 </p>
